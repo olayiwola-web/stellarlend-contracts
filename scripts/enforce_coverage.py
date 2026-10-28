@@ -30,6 +30,8 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+import utils.transport
+import utils.session
 DEFAULT_FLAT_THRESHOLD = 95.0
 
 
